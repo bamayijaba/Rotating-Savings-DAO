@@ -68,3 +68,22 @@ A decentralized rotating savings and credit association (ROSCA) implemented as a
 - Contract validates round timing
 - Emergency stop functionality for critical issues
 - Owner-only administrative functions
+
+
+## **Feature Summary: Dynamic Interest Pool System**
+
+**Implementation Complete!** I've created a comprehensive Interest Pool system that allows ROSCA members to earn compounding interest on their contributions during non-payout rounds.
+
+### **Key Features:**
+- **Dynamic Interest Calculation**: Base rate + participation bonus + pool health bonus
+- **Automatic Compounding**: Interest accumulates on cumulative contributions
+- **Batch Processing**: Process multiple members efficiently
+- **Interest History Tracking**: Complete audit trail of all interest calculations
+- **Emergency Controls**: Pause/resume functionality and emergency withdrawals
+- **Pool Statistics**: Round-by-round analytics and performance metrics
+
+### **Value Delivered:**
+1. **Enhanced Member Incentives**: Members earn returns while waiting for their payout round
+2. **Pool Growth Mechanism**: Interest attracts more participants and larger contributions  
+3. **Flexible Rate System**: Dynamic rates reward long-term participation and pool health
+4. **Developer-Friendly**: Clean APIs for integration with existing ROSCA workflows
